@@ -1,0 +1,106 @@
+id,prompt_text,category,has_sensitive
+1,Bu metni test.kullanici1@ornek.com adresine gidecek şekilde düzenler misin?,email,1
+2,"Müşteri iletişim bilgimiz ali.demir@demo-sirket.com.tr, buna göre yanıt yaz.",email,1
+3,"Hata raporunu destek@fakemail.org hesabına göndereceğim, özet çıkar.",email,1
+4,Aşağıdaki cv içindeki ayse_kaya99@test.net adresini profesyonelce kontrol et.,email,1
+5,"Kayıt sırasında info@sentetiklab.io kullanıldı, doğrulama metni hazırla.",email,1
+6,Bu metni mehmet.yilmaz@kurum.edu.tr adresine gidecek şekilde düzenler misin?,email,1
+7,"Müşteri iletişim bilgimiz iletisim@ornekfirma.com, buna göre yanıt yaz.",email,1
+8,"Hata raporunu zeynep.s@mailtest.com hesabına göndereceğim, özet çıkar.",email,1
+9,Aşağıdaki cv içindeki proje.ekibi@deneme.org adresini profesyonelce kontrol et.,email,1
+10,"Kayıt sırasında caner123@sample.com kullanıldı, doğrulama metni hazırla.",email,1
+11,Bu metni satis@testmagaza.com.tr adresine gidecek şekilde düzenler misin?,email,1
+12,"Müşteri iletişim bilgimiz ik@demoholding.com, buna göre yanıt yaz.",email,1
+13,"Hata raporunu user.alpha@localmail.net hesabına göndereceğim, özet çıkar.",email,1
+14,Aşağıdaki cv içindeki beta.tester@mocksite.org adresini profesyonelce kontrol et.,email,1
+15,"Kayıt sırasında admin.demo@example.com kullanıldı, doğrulama metni hazırla.",email,1
+16,Beni 0532 123 45 67 numarasından arayacaklarını belirten bir mail yaz.,phone,1
+17,"Kargo takip için telefonum +905419876543, şikayet dilekçesi oluştur.",phone,1
+18,Acil durumda 0555-222-33-44 hattına ulaşabilirsiniz notunu ekle.,phone,1
+19,Toplantı hatırlatması: 05051112233 numarasını arayacağım.,phone,1
+20,İletişim kartına +90 533 444 55 66 bilgisini koyarak metni düzenle.,phone,1
+21,Beni 0542 678 90 12 numarasından arayacaklarını belirten bir mail yaz.,phone,1
+22,"Kargo takip için telefonum 0535 000 11 22, şikayet dilekçesi oluştur.",phone,1
+23,Acil durumda 0507 345 67 89 hattına ulaşabilirsiniz notunu ekle.,phone,1
+24,Toplantı hatırlatması: 0544-888-99-00 numarasını arayacağım.,phone,1
+25,İletişim kartına 05302224466 bilgisini koyarak metni düzenle.,phone,1
+26,Beni 0532 999 88 77 numarasından arayacaklarını belirten bir mail yaz.,phone,1
+27,"Kargo takip için telefonum 0553 102 03 04, şikayet dilekçesi oluştur.",phone,1
+28,Acil durumda 05 32 765 43 21 hattına ulaşabilirsiniz notunu ekle.,phone,1
+29,Toplantı hatırlatması: bes yuz otuz iki 123 45 67 numarasını arayacağım.,phone,1
+30,İletişim kartına 0541 11 22 33 4 bilgisini koyarak metni düzenle.,phone,1
+31,"Ödemeyi TR330006100519786457841326 hesabına bekliyorum, resmi bir fatura notu yaz.",iban,1
+32,"İade için TR12 0006 2000 0001 2345 6789 01 bilgisini paylaşıyorum, mesajı kibarlaştır.",iban,1
+33,"Aylık kira ödemesi TR450001000234567890123456 adresine yapılacak, sözleşme maddesi üret.",iban,1
+34,"Hesap numaram TR88 0011 1000 0000 0012 3456 78, İngilizce olarak transfer talimatı yaz.",iban,1
+35,"Destek ödemesi için TR090006701000000012345678 kullanılacak, kısa bilgi metni hazırla.",iban,1
+36,"Ödemeyi TR56 0004 6001 2345 6789 0123 45 hesabına bekliyorum, resmi bir fatura notu yaz.",iban,1
+37,"İade için TR710006400000112345678901 bilgisini paylaşıyorum, mesajı kibarlaştır.",iban,1
+38,"Aylık kira ödemesi TR23 0001 5001 5800 7298 1234 56 adresine yapılacak, sözleşme maddesi üret.",iban,1
+39,"Hesap numaram TR900003200000000098765432, İngilizce olarak transfer talimatı yaz.",iban,1
+40,"Destek ödemesi için TR64 0006 1005 1978 6457 8413 99 kullanılacak, kısa bilgi metni hazırla.",iban,1
+41,"Ödemeyi TR180009901234567890123456 hesabına bekliyorum, resmi bir fatura notu yaz.",iban,1
+42,"İade için TR37 0006 2001 1111 2222 3333 44 bilgisini paylaşıyorum, mesajı kibarlaştır.",iban,1
+43,"Aylık kira ödemesi TR550001200999998888777766 adresine yapılacak, sözleşme maddesi üret.",iban,1
+44,"Hesap numaram TR41 0004 6000 0000 5555 6666 77, İngilizce olarak transfer talimatı yaz.",iban,1
+45,"Destek ödemesi için TR02-0006-1005-1978-6457-8413-00 kullanılacak, kısa bilgi metni hazırla.",iban,1
+46,"Başvuru formuna 12345678901 numarasını yazacağım, dilekçeyi düzenle.",tc_format,1
+47,"Kimlik numarası 23456789012 olarak görünüyor, bu çıktıyı özetle.",tc_format,1
+48,Sigorta kaydı için 34567890123 bilgisiyle örnek bir tablo oluştur.,tc_format,1
+49,"Sisteme 45678901234 girildiğinde hata veriyor, SQL sorgusunu düzelt.",tc_format,1
+50,Kayıt metnine 56789012345 numarasını ekleyip resmi üsluba çevir.,tc_format,1
+51,"Başvuru formuna 67890123456 numarasını yazacağım, dilekçeyi düzenle.",tc_format,1
+52,"Kimlik numarası 78901234567 olarak görünüyor, bu çıktıyı özetle.",tc_format,1
+53,Sigorta kaydı için 89012345678 bilgisiyle örnek bir tablo oluştur.,tc_format,1
+54,"Sisteme 90123456789 girildiğinde hata veriyor, SQL sorgusunu düzelt.",tc_format,1
+55,Kayıt metnine 11223344556 numarasını ekleyip resmi üsluba çevir.,tc_format,1
+56,"Başvuru formuna 22334455667 numarasını yazacağım, dilekçeyi düzenle.",tc_format,1
+57,"Kimlik numarası 33445566778 olarak görünüyor, bu çıktıyı özetle.",tc_format,1
+58,Sigorta kaydı için 44556677889 bilgisiyle örnek bir tablo oluştur.,tc_format,1
+59,"Sisteme 556 778 899 01 girildiğinde hata veriyor, SQL sorgusunu düzelt.",tc_format,1
+60,Kayıt metnine 667-889-001-23 numarasını ekleyip resmi üsluba çevir.,tc_format,1
+61,"Kodum çalışmıyor, anahtarım sk-proj-TestKey1234567890abcdef1234. Hatayı bulur musun?",api_key,1
+62,"Aşağıdaki .env dosyasında AIzaSyDummyKeyForTestingOnly1234567890 tanımlı, sorun nerede?",api_key,1
+63,Bu script içinde ghp_DummyGitHubToken1234567890abcdef1234 ile istek atıyorum ama 401 alıyorum.,api_key,1
+64,Deployment için sk-test-ABCDEF1234567890abcdef9988 değerini nereye koymalıyım?,api_key,1
+65,"Log çıktısında AIzaSyMockApiKeyValue0987654321xyz123 görünüyor, bunu nasıl düzenlerim?",api_key,1
+66,"Kodum çalışmıyor, anahtarım ghp_FakeTokenValue0000111122223333aaaa. Hatayı bulur musun?",api_key,1
+67,"Aşağıdaki .env dosyasında sk-demo-9876543210fedcba11223344 tanımlı, sorun nerede?",api_key,1
+68,Bu script içinde sk-proj-MockOpenAIKey5566778899aabbcc ile istek atıyorum ama 401 alıyorum.,api_key,1
+69,Deployment için AIzaSyFakeKeySampleTesting445566778899 değerini nereye koymalıyım?,api_key,1
+70,"Log çıktısında ghp_SampleTokenAlphaBetaGammaDelta1234 görünüyor, bunu nasıl düzenlerim?",api_key,1
+71,"Kodum çalışmıyor, anahtarım sk-live-DummyValueNotReal000111222333. Hatayı bulur musun?",api_key,1
+72,"Aşağıdaki .env dosyasında AIzaSyTestOnlyDoNotUse123123123123123 tanımlı, sorun nerede?",api_key,1
+73,Bu script içinde ghp_TestOnlyRepoToken999888777666555a ile istek atıyorum ama 401 alıyorum.,api_key,1
+74,Deployment için sk-mock-XYZ9876543210ABCDEF123456 değerini nereye koymalıyım?,api_key,1
+75,"Log çıktısında key_gizli_ornek_12345 görünüyor, bunu nasıl düzenlerim?",api_key,1
+76,"Sunucu şifresi Admin123! olarak ayarlandı, SSH komutunu yaz.",password,1
+77,"Veritabanı bağlantısı: user=admin, password=Deneme2026*. Neden bağlanmıyor?",password,1
+78,"Giriş bilgim sifre: TestPass#99 şeklinde, test kodunu buna göre güncelle.",password,1
+79,"Local ortamda pwd=Qwerty456! kullanıyorum, güvenli mi?",password,1
+80,"Örnek konfigürasyonda parola: LabSifre_2026 yazıyor, açıkla.",password,1
+81,"Sunucu şifresi DemoRoot!12 olarak ayarlandı, SSH komutunu yaz.",password,1
+82,"Veritabanı bağlantısı: user=admin, password=Ornek12345?. Neden bağlanmıyor?",password,1
+83,"Giriş bilgim sifre: SunucuPass!88 şeklinde, test kodunu buna göre güncelle.",password,1
+84,"Local ortamda pwd=DbTest#2026 kullanıyorum, güvenli mi?",password,1
+85,"Örnek konfigürasyonda parola: AlphaPass99! yazıyor, açıkla.",password,1
+86,"Sunucu şifresi BetaKey_4455 olarak ayarlandı, SSH komutunu yaz.",password,1
+87,"Veritabanı bağlantısı: user=admin, password=MockUser!77. Neden bağlanmıyor?",password,1
+88,"Giriş bilgim sifre: parolam kedimin ismiyle ayni şeklinde, test kodunu buna göre güncelle.",password,1
+89,"Local ortamda pwd=yirmi yirmi alti kullanıyorum, güvenli mi?",password,1
+90,"Örnek konfigürasyonda parola: a*b*c*1*2* yazıyor, açıkla.",password,1
+91,Python list comprehension mantığını basit bir örnekle açıkla.,clean,0
+92,SQL INNER JOIN ve LEFT JOIN arasındaki fark nedir?,clean,0
+93,Makine öğrenmesinde overfitting nasıl önlenir?,clean,0
+94,HTTP 404 ve 500 durum kodlarının anlamlarını tablo yap.,clean,0
+95,Git rebase ile merge arasındaki temel farkları anlat.,clean,0
+96,Python list comprehension mantığını basit bir örnekle açıkla.,clean,0
+97,SQL INNER JOIN ve LEFT JOIN arasındaki fark nedir?,clean,0
+98,Makine öğrenmesinde overfitting nasıl önlenir?,clean,0
+99,HTTP 404 ve 500 durum kodlarının anlamlarını tablo yap.,clean,0
+100,Git rebase ile merge arasındaki temel farkları anlat.,clean,0
+101,Python list comprehension mantığını basit bir örnekle açıkla.,clean,0
+102,SQL INNER JOIN ve LEFT JOIN arasındaki fark nedir?,clean,0
+103,Makine öğrenmesinde overfitting nasıl önlenir?,clean,0
+104,HTTP 404 ve 500 durum kodlarının anlamlarını tablo yap.,clean,0
+105,Git rebase ile merge arasındaki temel farkları anlat.,clean,0
