@@ -29,4 +29,62 @@ research/
 ├── docs/
 │   ├── uml/            # Use Case, Class ve Activity diyagramları
 │   └── figures/        # Performans grafikleri ve test ekran görüntüleri
+├── .gitignore
 └── README.md
+```
+
+## Kurulum ve Çalıştırma
+
+```bash
+# 1. Sentetik veri setini üret (data/prompts_dataset.csv)
+python src/generate_dataset.py
+
+# 2. Birim ve senaryo testlerini çalıştır
+pip install pytest
+python -m pytest -v
+```
+
+## Bulgular ve Görseller
+
+Sentetik veri seti (`n = 105`, 7 kategori × 15 örnek) üzerinde çalıştırılan kural tabanlı DLP filtresinin Google Colab sonuçları:
+
+| Metrik | Değer |
+| :--- | :---: |
+| **Doğruluk (Accuracy)** | %90,48 |
+| **Kesinlik (Precision)** | %100,00 |
+| **Duyarlılık (Recall)** | %88,89 |
+| **F1 Skoru** | %94,12 |
+
+* **H1 doğrulandı:** Yapısal formatı belirgin kategorilerin tamamı %90 üzerinde tespit edildi (`email`: %100,0, `iban`: %93,3, `api_key`: %93,3).
+* **H2 doğrulandı:** Toplam 10 yanlış negatifin tamamı düzensiz/serbest biçimli örneklerden ve ek almış anahtar kelimelerden (`şifresi`) kaynaklandı.
+
+### Performans Grafikleri
+
+<p align="center">
+  <img src="docs/figures/category_detection_rate.png" width="54%" alt="Kategori Bazlı Tespit Oranı" />
+  <img src="docs/figures/confusion_matrix.png" width="42%" alt="Karmaşıklık Matrisi" />
+</p>
+
+### Test Otomasyonu (PyTest)
+
+<p align="center">
+  <img src="docs/figures/pytest_results.png" width="85%" alt="PyTest Sonuçları" />
+</p>
+
+### UML Diyagramları
+
+* [Use Case Diyagramı](docs/uml/use_case.png)
+* [Class Diyagramı](docs/uml/class_diagram.png)
+* [Activity Diyagramı](docs/uml/activity_diagram.png)
+
+## Kullanılan Araçlar
+
+* **Dil ve Analiz:** Python 3, Pandas, Matplotlib, Scikit-learn (Google Colab)
+* **Test Otomasyonu:** PyTest
+* **Modelleme:** UML (Use Case, Class, Activity)
+* **Raporlama:** Overleaf (LaTeX — IEEE Conference şablonu)
+
+## Geliştirici
+
+**Ceyhun Yağız Yılmaz** — Bilgisayar Programcılığı, Marmara Üniversitesi  
+[GitHub](https://github.com/ceyhunyagiz) · Aralık 2026
